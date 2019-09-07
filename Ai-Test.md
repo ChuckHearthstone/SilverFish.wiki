@@ -2,7 +2,8 @@
 2.Clone this repository  
 3.Open solution with visual studio  
 4.Replace the [repository folder](https://github.com/ChuckHearthBuddy/SilverFish/blob/master/SilverFish.Test/AiTest.cs#L15) with your local repository  
-5.Find the one turn game board state from combat log file(The format is shown in step1)  
+5.Find the desired turn game board state from combat log file(The format is shown in step1), and **replace the file content in [test.txt](https://github.com/ChuckHearthBuddy/SilverFish/blob/master/src/data/test.txt)**.  
+   You can search the keyword `mana 6/6` to quickly find the turn you want.  
 6.Build the solution  
 7.Select menu Test-->Windows-->Test Explorer  
 8.Debug the test method  
