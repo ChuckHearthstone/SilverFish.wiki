@@ -1,2 +1,3 @@
 # Introduction
-Silverfish a Hearthstone AI derived from https://github.com/noHero123/silverfish, which based on `Heuristic Brute Force AI` algorithm. You can get more detail about the algorithm from thesis [Programming a Hearthstone agent usingMonte Carlo Tree Search](https://pdfs.semanticscholar.org/7815/dfed6cf222ff6bd3f80a7f88d26a58b8c28b.pdf)
+Silverfish a Hearthstone AI derived from https://github.com/noHero123/silverfish, which based on `Heuristic Brute Force AI` algorithm. You can get more detail about the algorithm from thesis [Programming a Hearthstone agent usingMonte Carlo Tree Search](https://pdfs.semanticscholar.org/7815/dfed6cf222ff6bd3f80a7f88d26a58b8c28b.pdf) in section `4.2 Heuristic Brute Force AI`.  
+[Can heuristic algorithms be brute force algorithms too?](https://www.quora.com/Can-heuristic-algorithms-be-brute-force-algorithms-too)
