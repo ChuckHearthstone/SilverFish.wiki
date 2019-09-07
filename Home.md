@@ -7,4 +7,5 @@ The Heuristic Brute Force AI attempt to look at all possible actions within itâ€
 The HBF AI does not consider the possible moves beyond the current turn, as there are too many possibilities, which prohibits brute-force search approach  
 # How to
 ## Ai Test
+https://github.com/ChuckHearthBuddy/SilverFish/wiki/Ai-Test
 
