@@ -5,3 +5,6 @@ Silverfish a Hearthstone AI derived from https://github.com/noHero123/silverfish
 4.2.2 Move Generation  
 The Heuristic Brute Force AI attempt to look at all possible actions within it’s turn. The number of possible moves scale exponentially with the number of minions on board and cards in hand, so the AI is limited to 30 seconds of computation, after which it gives up and plays the best sequence of moves that it has found thus far.
 The HBF AI does not consider the possible moves beyond the current turn, as there are too many possibilities, which prohibits brute-force search approach  
+# How to
+## Ai Test
+
