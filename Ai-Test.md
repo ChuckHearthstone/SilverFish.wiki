@@ -1,5 +1,5 @@
 1.Read the original documentation https://github.com/noHero123/silverfish/blob/master/README.md  
-2.Clone this repository  
+2.Clone this repository or download the zip file of source code    
 3.Open solution with visual studio  
 4.Replace the [repository folder](https://github.com/ChuckHearthBuddy/SilverFish/blob/master/SilverFish.Test/AiTest.cs#L15) with your local repository  
 5.Find the desired turn game board state from combat log file(The format is shown in step1), and **replace the file content in [test.txt](https://github.com/ChuckHearthBuddy/SilverFish/blob/master/DefaultRoutine/SilverFish/data/test.txt)**.  
