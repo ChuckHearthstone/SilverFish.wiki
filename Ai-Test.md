@@ -8,3 +8,4 @@
 7.Select menu Test-->Windows-->Test Explorer  
 8.Debug the test method  
 ![image](https://user-images.githubusercontent.com/3004057/64468632-a5795e80-d159-11e9-9f90-394e78e93a08.png)
+9.You can also analyze the play field detail with actions in log file under your local repository subfolder Logs\ChuckSilverFishAi\CombatLogs
