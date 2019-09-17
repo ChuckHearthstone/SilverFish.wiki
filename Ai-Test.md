@@ -4,7 +4,7 @@
 4.Replace the [repository folder](https://github.com/ChuckHearthstone/SilverFish/blob/master/Chuck.SilverFish.Test/TestBase.cs#L16) with your local repository  
 5.Find the desired turn game board state from combat log file(The format is shown in step1), and **replace the file content in [test.txt](https://github.com/ChuckHearthstone/SilverFish/blob/master/Chuck.SilverFish.Test/Data/test.txt)**.  
    You can search the keyword like `mana 6/6` to quickly find the turn you want.  
-6.Build the solution  
+6.Build the solution(https://github.com/ChuckHearthstone/SilverFish#for-developer)  
 7.Select menu Test-->Windows-->Test Explorer  
 8.Debug the test method  
 ![image](https://user-images.githubusercontent.com/3004057/64468632-a5795e80-d159-11e9-9f90-394e78e93a08.png)
